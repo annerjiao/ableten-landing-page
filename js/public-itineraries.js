@@ -27,9 +27,15 @@
     return row && row.duplicate ? 'Make it yours' : '';
   }
 
+  // page_url is ableten.xyz/itineraries/<path> once public pages live here (ADR-0003).
+  function pageUrl(row, slug) {
+    return /^https?:\/\//.test(row.page_url || '') ? escapeHtml(row.page_url) : appOrigin + '/c/' + slug;
+  }
+
   function renderCard(row) {
     const slug = encodeURIComponent(row.slug || '');
-    const href = appOrigin + '/c/' + slug;
+    const appHref = appOrigin + '/c/' + slug;
+    const href = pageUrl(row, slug);
     const title = escapeHtml(row.title || 'Itinerary');
     const meta = [];
     if (row.destination) meta.push(escapeHtml(row.destination));
@@ -40,7 +46,7 @@
       : '';
     const ctaLabel = copyCtaLabel(row);
     const cta = ctaLabel
-      ? '<a class="feed-card-cta" href="' + href + '?duplicate=1">' + ctaLabel + '</a>'
+      ? '<a class="feed-card-cta" href="' + appHref + '?duplicate=1">' + ctaLabel + '</a>'
       : '';
     const foot = (placeLabel || cta)
       ? '<div class="feed-card-foot">' + placeLabel + cta + '</div>'

@@ -5,3 +5,4 @@ Allow: /
 Llms-Txt: https://ableten.xyz/llms.txt
 
 Sitemap: https://ableten.xyz/sitemap.xml
+Sitemap: https://ableten.xyz/itineraries/sitemap.xml
