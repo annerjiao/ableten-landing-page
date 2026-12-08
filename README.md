@@ -56,10 +56,10 @@ See **[docs/seo-setup.md](./docs/seo-setup.md)**.
 |------|-----|--------|
 | `index.html` | `/` | Product (overview) |
 | `product/index.html` | `/product/` | Product hub |
-| `demo.html` | `/demo.html` | Product |
+| `demo.html` | `/demo` | Product |
 | `use-cases/index.html` | `/use-cases/` | Use cases hub |
 | `learn/index.html` | `/learn/` | Learn hub |
 | `source-library/index.html` | `/source-library/` | Learn |
 | `company/index.html` | `/company/` | Company hub |
-| `support.html` | `/support.html` | Company |
-| `privacy-policy.html` | `/privacy-policy.html` | Company |
+| `support.html` | `/support` | Company |
+| `privacy-policy.html` | `/privacy-policy` | Company |

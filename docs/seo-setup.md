@@ -74,9 +74,9 @@ If you front the site with Cloudflare:
 | Page | Canonical |
 |------|-----------|
 | Home | `https://ableten.xyz/` |
-| Support | `https://ableten.xyz/support.html` |
-| Privacy | `https://ableten.xyz/privacy-policy.html` |
-| Demo (video) | `https://ableten.xyz/demo.html` |
+| Support | `https://ableten.xyz/support` |
+| Privacy | `https://ableten.xyz/privacy-policy` |
+| Demo (video) | `https://ableten.xyz/demo` |
 
 Do not add `http://` or `www` URLs to the sitemap.
 
@@ -84,4 +84,4 @@ Do not add `http://` or `www` URLs to the sitemap.
 
 Product demo video lives on a dedicated **watch page** (`demo.html`), not the homepage. Google requires the video to be the primary content of the page for video search indexing.
 
-After deploy, in Search Console inspect **`https://ableten.xyz/demo.html`** and request indexing.
+After deploy, in Search Console inspect **`https://ableten.xyz/demo`** and request indexing.

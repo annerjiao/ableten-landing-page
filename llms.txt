@@ -4,10 +4,10 @@
 
 ## Site map
 
-- **Product** — what Ableten does: [overview](https://ableten.xyz/), [product hub](https://ableten.xyz/product/), [demo](https://ableten.xyz/demo.html)
+- **Product** — what Ableten does: [overview](https://ableten.xyz/), [product hub](https://ableten.xyz/product/), [demo](https://ableten.xyz/demo)
 - **Use cases** — jobs to be done: [use cases](https://ableten.xyz/use-cases/), [itinerary world feed](https://ableten.xyz/itineraries/) (public trip itineraries travelers published, searchable by place; each one lives at `https://ableten.xyz/itineraries/<trip-name>`, listed in the [itineraries sitemap](https://ableten.xyz/itineraries/sitemap.xml))
 - **Learn** — evergreen explainers: [learn](https://ableten.xyz/learn/), [what is a social second brain?](https://ableten.xyz/social-second-brain/)
-- **Company** — [company](https://ableten.xyz/company/), [support](https://ableten.xyz/support.html), [privacy](https://ableten.xyz/privacy-policy.html), [terms](https://ableten.xyz/terms-of-service.html)
+- **Company** — [company](https://ableten.xyz/company/), [support](https://ableten.xyz/support), [privacy](https://ableten.xyz/privacy-policy), [terms](https://ableten.xyz/terms-of-service)
 
 ## Getting Started
 
@@ -19,7 +19,7 @@ Quick paths to first success
 - [Use cases](https://ableten.xyz/use-cases/)
 - [Install Chrome extension](https://chromewebstore.google.com/detail/hpedofnkgonbhgecgkniomkfmanhmlnm)
 - [Sign up / log in to the web app](https://app.ableten.xyz)
-- [Support & FAQs](https://ableten.xyz/support.html)
+- [Support & FAQs](https://ableten.xyz/support)
 
 ## Core Concepts
 
@@ -30,8 +30,8 @@ Fundamental ideas to understand how Ableten works
 - [What is Ableten? (FAQ on homepage)](https://ableten.xyz/#faq-heading)
 - [Key terminology: highlights, collections, social second brain](https://ableten.xyz/social-second-brain/)
 - [Video transcript: save → collections → plans](https://ableten.xyz/)
-- [Privacy & data handling](https://ableten.xyz/privacy-policy.html)
-- [Terms of Service](https://ableten.xyz/terms-of-service.html)
+- [Privacy & data handling](https://ableten.xyz/privacy-policy)
+- [Terms of Service](https://ableten.xyz/terms-of-service)
 
 ### Terminology
 
@@ -51,7 +51,7 @@ Common use cases and workflows
 - [Screenshots become searchable places (email & OCR)](https://ableten.xyz/#upload)
 - [Plan from saved recommendations (Composer)](https://ableten.xyz/#plan)
 - [Turn the pile into a plan (AI Composer)](https://ableten.xyz/#composer)
-- [Email highlights to save@inbound.ableten.xyz](https://ableten.xyz/support.html)
+- [Email highlights to save@inbound.ableten.xyz](https://ableten.xyz/support)
 - [Export open tabs as a bibliography (APA / MLA) — Chrome extension](https://chromewebstore.google.com/detail/hpedofnkgonbhgecgkniomkfmanhmlnm)
 - [Tag References: auto-footnotes in Word documents — Chrome extension](https://chromewebstore.google.com/detail/hpedofnkgonbhgecgkniomkfmanhmlnm)
 
@@ -66,8 +66,8 @@ Main surfaces (no public developer API)
 
 ## Resources
 
-- [Support center](https://ableten.xyz/support.html)
-- [Privacy policy (Aljebra Inc.)](https://ableten.xyz/privacy-policy.html)
-- [Terms of Service (Aljebra Inc.)](https://ableten.xyz/terms-of-service.html)
+- [Support center](https://ableten.xyz/support)
+- [Privacy policy (Aljebra Inc.)](https://ableten.xyz/privacy-policy)
+- [Terms of Service (Aljebra Inc.)](https://ableten.xyz/terms-of-service)
 - [Sitemap](https://ableten.xyz/sitemap.xml)
 - [Published itineraries sitemap](https://ableten.xyz/itineraries/sitemap.xml)
